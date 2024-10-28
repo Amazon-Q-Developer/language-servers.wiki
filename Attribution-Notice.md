@@ -1,0 +1,14 @@
+The following are list of attribution notices tied to specific released versions of the Amazon Q Language Server for AWS Toolkit on specific IDEs.
+
+Click the links provided to download them.
+
+### Amazon Q Language Server for Visual Studio
+| Version| Link | Published Date |
+|---|---|---|
+| 2.1.2 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/1eefd3f9-43a2-4984-84e8-38fabcba5b58/THIRD_PARTY_LICENSES) | 2024-09-09 |
+| 2.1.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/6bf1c42f-ea8b-4e6b-be74-f2f2c7d6ccaa/THIRD_PARTY_LICENSES) | 2024-08-22 |
+| 2.0.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/a8dafbc7-b928-4ca5-82b4-c261f51dd39f/THIRD_PARTY_LICENSES) | 2024-07-02 |
+| 1.0.1 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/b275fad0-ddce-4233-9af2-51eda4f88a00/THIRD_PARTY_LICENSES) | 2024-06-03 |
+| 1.0.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/c5a96c74-0a93-40ab-81c7-f58bb3c30e88/THIRD_PARTY_LICENSES) | 2024-03-26 |
+| 0.1.2 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/032e3dcc-a411-4917-8785-aada4bfb8642/THIRD_PARTY_LICENSES) | 2024-02-01 |
+| 0.1.1 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/ddaba481-d1cc-4e0f-abc0-be8baecdfbbf/THIRD_PARTY_LICENSES) | 2023-11-22  |
