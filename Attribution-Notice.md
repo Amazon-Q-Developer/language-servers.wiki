@@ -5,7 +5,7 @@ Click the links provided to download them.
 ### Amazon Q Language Server for Visual Studio
 | Version| Link | Published Date |
 |---|---|---|
-| 2.2.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/4a564bdb-9651-429c-936d-006920f020f4/THIRD_PARTY_LICENSES) | 2024-10-18 |
+| 2.2.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/4a564bdb-9651-429c-936d-006920f020f4/THIRD_PARTY_LICENSES) | 2024-11-18 |
 | 2.1.2 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/1eefd3f9-43a2-4984-84e8-38fabcba5b58/THIRD_PARTY_LICENSES) | 2024-09-09 |
 | 2.1.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/6bf1c42f-ea8b-4e6b-be74-f2f2c7d6ccaa/THIRD_PARTY_LICENSES) | 2024-08-22 |
 | 2.0.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/a8dafbc7-b928-4ca5-82b4-c261f51dd39f/THIRD_PARTY_LICENSES) | 2024-07-02 |
