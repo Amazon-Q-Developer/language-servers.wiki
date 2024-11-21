@@ -2,7 +2,7 @@ The following are list of attribution notices tied to specific released versions
 
 Click the links provided to download them.
 
-### Amazon Q Language Server for Visual Studio
+### Amazon Q Language Server
 | Version| Link | Published Date |
 |---|---|---|
 | 2.2.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/4a564bdb-9651-429c-936d-006920f020f4/THIRD_PARTY_LICENSES) | 2024-11-18 |
