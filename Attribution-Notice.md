@@ -5,6 +5,7 @@ Click the links provided to download them.
 ### Amazon Q Language Server
 | Version| Link | Published Date |
 |---|---|---|
+| 3.2.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/eb2fbcc5-3cff-4a82-abce-c4d025bb31f8/THIRD_PARTY_LICENSES) | 2025-04-03 |
 | 3.1.2 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/044d86e8-3140-4451-a0cd-dde5d87bb708/THIRD_PARTY_LICENSES) | 2025-02-25 |
 | 3.1.1 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/21c46540-800a-44a7-a278-b5ced39c05b6/THIRD_PARTY_LICENSES) | 2025-02-04 | 
 | 3.1.0 | [ THIRD_PARTY_LICENSES ](https://aws-language-servers.us-east-1.amazonaws.com/17547621-32f8-4892-81d7-1c822bf240c6/THIRD_PARTY_LICENSES) | 2025-01-29 | 
