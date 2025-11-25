@@ -5,6 +5,7 @@ Click the links provided to download them.
 ### Amazon Q Agentic Chat Language Server
 | Version| Link | Published Date |
 |---|---|---|
+| 1.48.0 | [THIRD_PARTY_LICENSES](https://aws-language-servers.us-east-1.amazonaws.com/81cd149e-3a9f-4a30-b7cb-627159286a4d/THIRD_PARTY_LICENSES) | 2025-11-25 |
 | 1.47.1 | [THIRD_PARTY_LICENSES](https://aws-language-servers.us-east-1.amazonaws.com/b5326259-b83a-41a5-9699-796c6b6f552e/THIRD_PARTY_LICENSES) | 2025-11-21 |
 | 1.47.0 | [THIRD_PARTY_LICENSES](https://aws-language-servers.us-east-1.amazonaws.com/8ce26f19-1b75-4bd9-943b-ae70c15a8f27/THIRD_PARTY_LICENSES) | 2025-11-21 |
 | 1.46.0 | [THIRD_PARTY_LICENSES](https://aws-language-servers.us-east-1.amazonaws.com/074a2331-8b81-4dd1-be78-d870e934e7f6/THIRD_PARTY_LICENSES) | 2025-11-18 |
